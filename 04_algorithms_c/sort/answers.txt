@@ -1,0 +1,24 @@
+sort1 uses: Bubble
+
+How do you know?: It was faster than the sort3 in with the sorted sample, but was the slowest in the other cases.
+
+reversed50,000    -->   5.067s
+sorted50,000      -->   0.547s
+random50,000      -->   5.492S
+___
+sort2 uses: Merge
+
+How do you know?: Because it takes a similar time in every test.
+
+reversed50,000    -->   0.490s
+sorted50,000      -->   0.476s
+random50,000      -->   0.433S
+___
+sort3 uses: Select
+
+How do you know?: Takes to much time even when the sample is sorted.
+
+reversed50,000    -->   2.548s
+sorted50,000      -->   2.433s
+random50,000      -->   2.120S
+___
